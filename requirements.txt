@@ -1,6 +1,6 @@
 streamlit
 pandas
-matplotlib
-openpyxl
+plotly
+fpdf
 xlsxwriter
-fpdf2
+openpyxl
